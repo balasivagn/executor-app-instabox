@@ -1,0 +1,21 @@
+{
+  "name": "@masalageek.executor.community/instabox",
+  "version": "0.1.0",
+  "description": "Manage InstaBox (instabox.sh) Firecracker cloud sandboxes from Executor: curated lifecycle tools, full OpenAPI v1 router with approval gates, and a live React dashboard.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/balasivagn/executor-app-instabox.git"
+  },
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "apps": "0.0.1-beta.148",
+    "react": "19.3.0",
+    "react-dom": "19.3.0"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.0",
+    "@types/react-dom": "19.3.0"
+  }
+}

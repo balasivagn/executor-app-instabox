@@ -1,0 +1,81 @@
+/* Includes Preflight so controls do not keep browser default styles. */
+@import "tailwindcss";
+
+@theme {
+  --font-sans: Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", "SF Mono", ui-monospace, Menlo, Consolas, monospace;
+
+  /* Surfaces and text */
+  --color-canvas: #f8f8fb;
+  --color-sunken: #f2f2f7;
+  --color-line: #e4e4ed;
+  --color-line-strong: #cfcfdd;
+  --color-ink: #1c1b2e;
+  --color-muted: #5b5a72;
+  --color-faint: #716f88;
+  --color-terminal: #14132b;
+
+  /* Brand, from icon.svg */
+  --color-brand: #1e1b4b;
+  --color-brand-hover: #312c74;
+  --color-brand-soft: #efeffa;
+  --color-sky: #38bdf8;
+  --color-box: #f97316;
+
+  /* Status: text, soft background and border */
+  --color-ok: #1f6b3f;
+  --color-ok-soft: #e9f6ee;
+  --color-ok-line: #c5e3d0;
+  --color-warn: #85500d;
+  --color-warn-soft: #fdf5e6;
+  --color-warn-line: #f0dab0;
+  --color-danger: #a4322a;
+  --color-danger-hover: #8a2821;
+  --color-danger-soft: #fdf2f1;
+  --color-danger-line: #eccfcb;
+  --color-info: #1d5f86;
+  --color-info-soft: #ecf6fc;
+  --color-info-line: #c8e3f3;
+}
+
+@layer base {
+  :root {
+    color-scheme: light;
+    font-family: var(--font-sans);
+    color: var(--color-ink);
+    background: var(--color-canvas);
+    font-synthesis: none;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+  body {
+    margin: 0;
+    background: var(--color-canvas);
+  }
+  button,
+  input,
+  select,
+  textarea {
+    font: inherit;
+  }
+  code,
+  kbd,
+  pre,
+  samp {
+    font-family: var(--font-mono);
+  }
+  dialog::backdrop {
+    background: rgb(20 19 43 / 0.4);
+  }
+  ::selection {
+    background: #cfe9f8;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 1.5s !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
